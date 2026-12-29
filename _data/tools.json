@@ -1676,6 +1676,14 @@
     "featured": false
   },
   {
+    "name": "Korean Review Reply Generator",
+    "url": "https://treo66243-ctrl.github.io/review-generator/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Korean-language tool that generates customer review replies for small business owners in selectable tones, with no signup required.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
