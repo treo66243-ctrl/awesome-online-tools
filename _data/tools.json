@@ -1540,6 +1540,14 @@
     "featured": false
   },
   {
+    "name": "Korean Review Reply Generator",
+    "url": "https://treo66243-ctrl.github.io/review-generator/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Korean-language tool that generates customer review replies for small business owners in selectable tones, with no signup required.",
+    "featured": false
+  },
+  {
     "name": "Get Cursive Generator",
     "url": "https://getcursivegenerator.com/",
     "description": "Turns text into copy-and-paste cursive letters or downloads it in 104 handwriting fonts as PNG, SVG or PDF.",
@@ -1673,14 +1681,6 @@
     "category": "Writing Tools",
     "pricing": "Free",
     "description": "Convert plain text into bold and 25 other Unicode styles, preview them live, then copy and paste anywhere online.",
-    "featured": false
-  },
-  {
-    "name": "Korean Review Reply Generator",
-    "url": "https://treo66243-ctrl.github.io/review-generator/",
-    "category": "Writing Tools",
-    "pricing": "Free",
-    "description": "Korean-language tool that generates customer review replies for small business owners in selectable tones, with no signup required.",
     "featured": false
   },
   {
